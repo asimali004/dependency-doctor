@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Dependency Doctor</title><desc id="desc">A dependency graph with a diagnostic pulse and a small conflict warning.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#173348"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6cf2cf" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<g stroke="#4de8bf" stroke-width="4" fill="none" opacity=".8"><path d="M755 77L885 154L1031 74M885 154L1006 264M885 154L705 282"/><path d="M705 282L1006 264" stroke-dasharray="10 8" stroke="#fbbf79"/></g>
+<g fill="#0f293a" stroke="#4de8bf" stroke-width="3"><rect x="704" y="44" width="103" height="66" rx="14"/><rect x="829" y="119" width="112" height="70" rx="14"/><rect x="980" y="41" width="103" height="64" rx="14"/><rect x="651" y="248" width="108" height="66" rx="14"/><rect x="952" y="230" width="108" height="66" rx="14" stroke="#fbbf79"/></g>
+<g font-family="monospace" font-size="24" text-anchor="middle" fill="#dcf7f2"><text x="755" y="85">app</text><text x="885" y="163">lib</text><text x="1031" y="80">api</text><text x="705" y="290">&gt;=2</text><text x="1006" y="273" fill="#fbbf79">&lt;2</text></g>
+<path d="M84 235h76l16-29 23 66 24-46h90" fill="none" stroke="#4de8bf" stroke-width="5" stroke-linejoin="round"/>
+<text x="84" y="112" font-family="Verdana,sans-serif" font-size="22" letter-spacing="4" fill="#4de8bf">PYTHON • READ-ONLY CLI</text><text x="84" y="174" font-family="Verdana,sans-serif" font-weight="700" font-size="51" fill="#f6fcff">Dependency Doctor</text><text x="84" y="313" font-family="Verdana,sans-serif" font-size="19" fill="#a2baca">Trace the conflict before changing the environment.</text>
+</svg>

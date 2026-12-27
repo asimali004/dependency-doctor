@@ -1,0 +1,8 @@
+[project]
+name = "sample-project"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["analysis-app>=2", "fastmath>=1"]
+
+[project.optional-dependencies]
+visual = ["viz-app==1.4"]

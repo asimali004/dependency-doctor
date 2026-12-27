@@ -1,0 +1,5 @@
+# Synthetic example; these are illustrative package names.
+analysis-app>=2
+viz-app==1.4
+fastmath>=1
+win-support; sys_platform == "win32"
